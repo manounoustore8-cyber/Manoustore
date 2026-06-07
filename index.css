@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manou Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1400');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero p{
+    max-width:700px;
+    margin-top:15px;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 28px;
+    border-radius:8px;
+    text-decoration:none;
+    color:white;
+    background:#22c55e;
+}
+
+.section{
+    padding:70px 8%;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0f172a;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.price{
+    color:#2563eb;
+    font-size:20px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.about{
+    background:white;
+    text-align:center;
+}
+
+.contact{
+    text-align:center;
+    background:#e2e8f0;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">MANOU STORE</div>
+
+    <nav>
+        <a href="#home">Akèy</a>
+        <a href="#products">Pwodwi</a>
+        <a href="#about">Sou Nou</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Byenvini nan Manou Store</h1>
+    <p>
+        Pi bon rad ak akseswa pou kay ou.
+        Bon kalite, bon sèvis ak pri abòdab.
+    </p>
+
+    <a class="btn"
+       href="https://wa.me/50943100921"
+       target="_blank">
+       Kòmande sou WhatsApp
+    </a>
+</section>
+
+<section class="section" id="products">
+    <h2>Pwodwi Nou Yo</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600">
+            <div class="card-content">
+                <h3>Rad Fashion</h3>
+                <p>Rad modèn pou fanm ak gason.</p>
+                <div class="price">$25+</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600">
+            <div class="card-content">
+                <h3>Mont & Akseswa</h3>
+                <p>Mont, sak ak bijou élégan.</p>
+                <div class="price">$15+</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600">
+            <div class="card-content">
+                <h3>Dekorasyon Kay</h3>
+                <p>Akseswa pou salon ak chanm.</p>
+                <div class="price">$20+</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section about" id="about">
+    <h2>Sou Manou Store</h2>
+
+    <p>
+        Manou Store se yon biznis ki espesyalize nan vann rad,
+        akseswa pèsonèl ak dekorasyon pou kay.
+        Objektif nou se pote élégans, kalite ak satisfaksyon
+        bay chak kliyan.
+    </p>
+</section>
+
+<section class="section contact" id="contact">
+    <h2>Kontakte Nou</h2>
+
+    <p>WhatsApp: +509 4310-0921</p>
+    <br>
+
+    <a class="btn"
+       href="https://wa.me/50943100921"
+       target="_blank">
+       Voye Mesaj
+    </a>
+</section>
+
+<footer>
+    © 2026 Manou Store - Tout dwa rezève.
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/50943100921"
+   target="_blank">
+☎
+</a>
+
+</body>
+</html>
+
